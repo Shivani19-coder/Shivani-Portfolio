@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shivani Sendhav | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        nav {
+            background: #111827;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 8%;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav h2 {
+            color: #60a5fa;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #60a5fa;
+        }
+
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(to right, #2563eb, #1e3a8a);
+            color: white;
+            padding: 20px;
+        }
+
+        .hero-content h1 {
+            font-size: 55px;
+            margin-bottom: 10px;
+        }
+
+        .hero-content span {
+            color: #facc15;
+        }
+
+        .hero-content p {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: white;
+            color: #1e3a8a;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #111827;
+            color: white;
+        }
+
+        section {
+            padding: 70px 10%;
+        }
+
+        .title {
+            text-align: center;
+            font-size: 35px;
+            margin-bottom: 40px;
+            color: #1e3a8a;
+        }
+
+        .about p {
+            text-align: center;
+            max-width: 700px;
+            margin: auto;
+            font-size: 18px;
+        }
+
+        .skills-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-box {
+            background: white;
+            padding: 25px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+            font-weight: bold;
+        }
+
+        .skill-box:hover {
+            transform: translateY(-5px);
+        }
+
+        .project-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .project-info {
+            padding: 20px;
+        }
+
+        .project-info h3 {
+            margin-bottom: 10px;
+            color: #1e3a8a;
+        }
+
+        .project-info p {
+            margin-bottom: 15px;
+        }
+
+        .project-link {
+            display: inline-block;
+            color: #2563eb;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .project-link:hover {
+            text-decoration: underline;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact p {
+            margin: 8px 0;
+        }
+
+        .contact a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        footer {
+            background: #111827;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media(max-width: 768px) {
+            .hero-content h1 {
+                font-size: 38px;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>Portfolio</h2>
+
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Hello, I'm <span>Shivani</span></h1>
+            <p>MCA Student | Aspiring IT Professional</p>
+            <a href="#projects" class="btn">View Projects</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+        <h2 class="title">About Me</h2>
+
+        <p>
+            I am an MCA student passionate about technology,
+            data analysis and web development. I enjoy creating
+            responsive websites and interactive dashboards using
+            HTML, CSS, Python, SQL and Microsoft Excel.
+        </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2 class="title">My Skills</h2>
+
+        <div class="skills-content">
+            <div class="skill-box">HTML</div>
+            <div class="skill-box">CSS</div>
+            <div class="skill-box">Python</div>
+            <div class="skill-box">SQL</div>
+            <div class="skill-box">MS Excel</div>
+            <div class="skill-box">MongoDB</div>
+            <div class="skill-box">C / C++</div>
+            <div class="skill-box">Java</div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2 class="title">My Projects</h2>
+
+        <div class="project-container">
+
+            <!-- Restaurant Website -->
+            <div class="project-card">
+                <img src="c:\Users\admin\Desktop\Projects\retaurant.jpg"
+                     alt="Restaurant Website">
+
+                <div class="project-info">
+                    <h3>Restaurant Website</h3>
+
+                    <p>
+                        Responsive restaurant website developed
+                        using HTML and CSS with food menu,
+                        categories and contact section.
+                    </p>
+
+                    <a class="project-link"
+                       href="https://github.com/Shivani19-coder/Restaurant-Website"
+                       target="_blank">
+                        View on GitHub →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Sales Data Analysis -->
+            <div class="project-card">
+                <img src="c:\Users\admin\Desktop\Projects\sales.jpg"
+                     alt="Sales Data Analysis Dashboard">
+
+                <div class="project-info">
+                    <h3>Sales Data Analysis</h3>
+
+                    <p>
+                        Interactive Excel dashboard analyzing
+                        sales, profit, orders, monthly trends,
+                        regions and product categories.
+                    </p>
+
+                    <a class="project-link"
+                       href="https://github.com/Shivani19-coder/Sales-Data-Analysis"
+                       target="_blank">
+                        View on GitHub →
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <h2 class="title">Contact Me</h2>
+
+        <p>Email:
+            <a href="mailto:sendhavshivani9@gmail.com">
+                sendhavshivani9@gmail.com
+            </a>
+        </p>
+
+    <p>
+    LinkedIn:
+    <a href="https://www.linkedin.com/in/shivani-sendhav-64970b372/"
+       target="_blank"
+       rel="noopener noreferrer">
+       Visit My LinkedIn Profile
+    </a>
+</p>
+
+        <p>Location: Indore, India</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Shivani Sendhav | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
